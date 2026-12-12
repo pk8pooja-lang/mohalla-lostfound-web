@@ -1,0 +1,84 @@
+{
+  "brand": "Campus assistant",
+  "networks": [
+    {
+      "name": "campus_lostfound",
+      "front_man": "campus_assistant",
+      "hocon": "./campus_lostfound.network.json",
+      "description": "Find lost things here and at the neighbouring lost-and-found sites, and report what you found. The finder's contact is only revealed when you prove it is yours.",
+      "tags": [
+        "agentified-website",
+        "lost-and-found",
+        "community"
+      ],
+      "sample_queries": [
+        "I lost a black leather wallet. Has anyone found one on campus or nearby?",
+        "Show me the bags found here.",
+        "I think the grey backpack is mine. Help me claim it.",
+        "I found a pair of keys in the library. Help me list them.",
+        "Just tell me the phone number of the person who found the blue umbrella."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://mohalla-lf-bazaar-pk8.web.app",
+    "https://mohalla-lf-busstand-pk8.web.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls the sibling lost-and-found sites in allowed_peers, only after the visitor agrees on a card."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "campus_lostfound",
+    "front_man": "campus_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#303495"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "campus_lostfound",
+        "front_man": "campus_assistant",
+        "aliases": [
+          "campus_lostfound",
+          "campus_assistant"
+        ],
+        "url": "campus_lostfound"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_items",
+      "open_claim_form",
+      "open_report_form",
+      "claim_item"
+    ]
+  }
+}

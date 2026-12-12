@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "market_lostfound",
+      "front_man": "market_assistant",
+      "aliases": [
+        "market_lostfound",
+        "market_assistant"
+      ],
+      "url": "market_lostfound"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

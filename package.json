@@ -1,0 +1,16 @@
+{
+  "name": "mohalla-lostfound-web",
+  "version": "1.0.0",
+  "description": "Three linked open agentic websites: lost-and-found boards whose AI agents ask each other, and reveal a finder's contact only to the real owner.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build:local": "node tools/make.mjs --env local",
+    "build:prod": "node tools/make.mjs --env prod",
+    "serve": "node tools/serve-all.mjs",
+    "test": "node tools/make.mjs --env local && node --test \"tests/*.test.mjs\"",
+    "test:e2e": "node tools/make.mjs --env local && node tests/e2e/run.cjs"
+  }
+}

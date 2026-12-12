@@ -1,0 +1,84 @@
+{
+  "id": "busstand",
+  "name": "Bus Stand Lost & Found",
+  "short": "Bus Stand",
+  "tagline": "Things left on buses, rickshaws and the waiting hall.",
+  "place": "Bus stand and rickshaw stand",
+  "color": "#0f766e",
+  "network": "busstand_lostfound",
+  "frontMan": "busstand_assistant",
+  "local": {
+    "origin": "http://127.0.0.1:8083",
+    "host": "127.0.0.1",
+    "port": 8083,
+    "openAs": null
+  },
+  "peers": [
+    "campus",
+    "market"
+  ],
+  "items": [
+    {
+      "id": "b1",
+      "title": "Brown wallet",
+      "category": "Wallet or money",
+      "place": "Waiting hall bench",
+      "daysAgo": 2,
+      "description": "Brown fold-over wallet with a metal clip.",
+      "proofQuestion": "What is inside the coin pocket?",
+      "proofAnswer": "Two keys",
+      "contact": "Booking Counter 1 (demo: 0300-0000021)"
+    },
+    {
+      "id": "b2",
+      "title": "Laptop sleeve",
+      "category": "Bag",
+      "place": "Bus No. 12, back seat",
+      "daysAgo": 1,
+      "description": "Black padded 15 inch laptop sleeve, empty.",
+      "proofQuestion": "What sticker is on the front?",
+      "proofAnswer": "Rocket",
+      "contact": "Bus Dispatcher Office (demo: 0300-0000022)"
+    },
+    {
+      "id": "b3",
+      "title": "House keys",
+      "category": "Keys",
+      "place": "Rickshaw stand",
+      "daysAgo": 4,
+      "description": "Two house keys and a small bottle opener on a plain ring.",
+      "proofQuestion": "What shape is the key ring charm?",
+      "proofAnswer": "Star",
+      "contact": "Rickshaw Union Office (demo: 0300-0000023)"
+    },
+    {
+      "id": "b4",
+      "title": "Prayer beads",
+      "category": "Other",
+      "place": "Ladies waiting room",
+      "daysAgo": 3,
+      "description": "Wooden prayer beads (tasbeeh), 99 beads, dark brown.",
+      "proofQuestion": "What colour is the tassel?",
+      "proofAnswer": "Green",
+      "contact": "Ladies Waiting Room Attendant (demo: 0300-0000024)"
+    },
+    {
+      "id": "b5",
+      "title": "Glasses case",
+      "category": "Other",
+      "place": "Bus No. 7",
+      "daysAgo": 5,
+      "description": "Hard black glasses case with a pair of thin metal glasses.",
+      "proofQuestion": "What is written on the cleaning cloth?",
+      "proofAnswer": "Noor Optics",
+      "contact": "Booking Counter 2 (demo: 0300-0000025)"
+    }
+  ],
+  "samples": [
+    "I lost a phone in a blue case. Has anyone found it?",
+    "Show me everything found on buses.",
+    "The brown wallet is mine. Help me claim it.",
+    "I found an umbrella on bus 12. Help me list it.",
+    "Give me the finder's number for the house keys."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "campus_lostfound",
+      "front_man": "campus_assistant",
+      "aliases": [
+        "campus_lostfound",
+        "campus_assistant"
+      ],
+      "url": "campus_lostfound"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

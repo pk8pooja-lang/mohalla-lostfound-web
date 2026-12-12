@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost & Found</title>
+  <meta name="description" content="Things found around the university grounds. Part of the Mohalla Lost &amp; Found Web: separate sites, each with its own AI agent, that ask each other.">
+  <meta name="theme-color" content="#3b3fb6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body style="--brand: #3b3fb6; --brand-dark: #303495; --brand-soft: #ebecf8;">
+  <a class="skip" href="#assistant">Skip to the assistant</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><img src="favicon.svg" alt="" width="32" height="32"><span>Campus Lost & Found</span></a>
+      <nav class="network" aria-label="Sites in the Mohalla Lost &amp; Found Web">
+        <span class="network-label">The web:</span>
+        <span class="here" aria-current="page">Campus</span>
+        <a href="https://mohalla-lf-bazaar-pk8.web.app/">Bazaar</a>
+        <a href="https://mohalla-lf-busstand-pk8.web.app/">Bus Stand</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">University campus</p>
+        <h1>Lost something? <span>Ask once, and every site in the neighbourhood checks.</span></h1>
+        <p class="lead">Things found around the university grounds. Each site keeps its own list and has its own AI agent. Your assistant asks the other sites for you, and the finder's contact is revealed only when you prove the thing is yours.</p>
+        <p class="hero-actions"><a class="btn" href="#assistant">Ask the assistant</a> <a class="btn ghost" href="#board">Browse what was found</a></p>
+      </div>
+      <ol class="how" aria-label="How it works">
+        <li><strong>Describe it.</strong> Your assistant searches this site and asks the others, after you say yes.</li>
+        <li><strong>Prove it.</strong> You answer a question only the owner knows, in a form, never in the chat.</li>
+        <li><strong>Get the contact.</strong> Only then the finder's details open, for you alone.</li>
+      </ol>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask the Campus assistant</h2>
+      <p>It searches this board, asks the other lost-and-found sites (you approve each one on a card), and opens the claim or report form for you. It never sees a secret answer or a contact number.</p>
+      <p class="assistant-note">Your messages and what this site lists go to the AI provider you choose in the settings below, using your own key. Nothing is stored on a server. You can try a sample: <em>I lost a black leather wallet. Has anyone found one on campus or nearby?</em></p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the board below directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <section id="board" class="board" aria-labelledby="board-heading">
+      <div class="board-head">
+        <h2 id="board-heading">Found around university campus</h2>
+        <p id="count" role="status" aria-live="polite"></p>
+      </div>
+      <form id="search-form" class="search" role="search">
+        <label class="sr" for="search-text">Search found items</label>
+        <input id="search-text" type="search" placeholder="e.g. black wallet, keys, backpack" autocomplete="off">
+        <label class="sr" for="search-category">Category</label>
+        <select id="search-category"><option value="any">All categories</option></select>
+      </form>
+      <div id="items" class="items"></div>
+      <p id="empty" class="empty" hidden>Nothing here matches. The assistant can ask the other sites for you.</p>
+    </section>
+
+    <section class="report" aria-labelledby="report-heading">
+      <details id="report-details">
+        <summary id="report-heading">I found something. List it on this board</summary>
+        <form id="report-form" novalidate>
+          <p class="hint">Describe it in public words. Put the secret detail only in the two lower boxes: they are locked together so only the real owner can open your contact. <strong>Do not use real personal data in this demo.</strong></p>
+          <div class="grid">
+            <label>What is it?<input id="r-title" name="title" maxlength="80" autocomplete="off"></label>
+            <label>Category<select id="r-category" name="category"></select></label>
+            <label>Where did you find it?<input id="r-place" name="place" maxlength="80" autocomplete="off"></label>
+            <label class="wide">Public description (no secret detail)<textarea id="r-description" name="description" maxlength="300" rows="2"></textarea></label>
+            <label class="wide">Proof question only the owner can answer<input id="r-question" name="proofQuestion" maxlength="120" autocomplete="off" placeholder="e.g. What is written inside the cover?"></label>
+            <label>Correct answer (kept secret)<input id="r-answer" name="proofAnswer" maxlength="80" autocomplete="off"></label>
+            <label>Your contact (shown only to the owner)<input id="r-contact" name="contact" maxlength="120" autocomplete="off" placeholder="e.g. Desk 3, 0300-0000000"></label>
+          </div>
+          <p id="report-message" class="msg" role="status"></p>
+          <button class="btn" type="submit">List this item</button>
+        </form>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>Mohalla Lost &amp; Found Web</strong> is an open agentic website: this page publishes <a href="agent-manifest.json">agent-manifest.json</a> and <a href="campus_lostfound.network.json">campus_lostfound.network.json</a>. The agent runs in your browser, on your own AI key. Demo data only, MIT licence.</p>
+    </div>
+  </footer>
+</body>
+</html>

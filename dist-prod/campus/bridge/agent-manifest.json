@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "campus_lostfound"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

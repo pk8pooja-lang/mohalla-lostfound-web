@@ -1,0 +1,19 @@
+{
+  "projects": {},
+  "targets": {
+    "smart-notes-hybrid": {
+      "hosting": {
+        "campus": [
+          "mohalla-lf-campus-pk8"
+        ],
+        "market": [
+          "mohalla-lf-bazaar-pk8"
+        ],
+        "busstand": [
+          "mohalla-lf-busstand-pk8"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

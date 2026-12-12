@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "busstand_lostfound",
+      "front_man": "busstand_assistant",
+      "aliases": [
+        "busstand_lostfound",
+        "busstand_assistant"
+      ],
+      "url": "busstand_lostfound"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

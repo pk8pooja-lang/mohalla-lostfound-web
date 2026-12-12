@@ -1,0 +1,84 @@
+{
+  "id": "campus",
+  "name": "Campus Lost & Found",
+  "short": "Campus",
+  "tagline": "Things found around the university grounds.",
+  "place": "University campus",
+  "color": "#3b3fb6",
+  "network": "campus_lostfound",
+  "frontMan": "campus_assistant",
+  "local": {
+    "origin": "http://127.0.0.1:8080",
+    "host": "127.0.0.1",
+    "port": 8080,
+    "openAs": null
+  },
+  "peers": [
+    "market",
+    "busstand"
+  ],
+  "items": [
+    {
+      "id": "c1",
+      "title": "Grey backpack",
+      "category": "Bag",
+      "place": "Library, 2nd floor reading hall",
+      "daysAgo": 1,
+      "description": "Grey laptop backpack, zip on the front pocket is broken.",
+      "proofQuestion": "Which book is inside the main compartment?",
+      "proofAnswer": "Organic Chemistry",
+      "contact": "Campus Security Desk, Gate 2 (demo: 0300-0000001)"
+    },
+    {
+      "id": "c2",
+      "title": "Silver earbuds case",
+      "category": "Phone or electronics",
+      "place": "Cafeteria, near the water cooler",
+      "daysAgo": 3,
+      "description": "Small silver wireless earbuds charging case with a scratched lid.",
+      "proofQuestion": "What name is on the sticker under the case?",
+      "proofAnswer": "Zara",
+      "contact": "Student Affairs Office, Room 14 (demo: 0300-0000002)"
+    },
+    {
+      "id": "c3",
+      "title": "Student ID card",
+      "category": "Documents or ID",
+      "place": "Computer lab corridor",
+      "daysAgo": 2,
+      "description": "University student ID card in a clear plastic holder.",
+      "proofQuestion": "What is the last name on the card?",
+      "proofAnswer": "Qureshi",
+      "contact": "Computer Lab Office (demo: 0300-0000003)"
+    },
+    {
+      "id": "c4",
+      "title": "Blue umbrella",
+      "category": "Other",
+      "place": "Bus bay, main gate",
+      "daysAgo": 5,
+      "description": "Dark blue folding umbrella with a wooden handle.",
+      "proofQuestion": "What colour is the strap?",
+      "proofAnswer": "Maroon",
+      "contact": "Main Gate Guard Room (demo: 0300-0000004)"
+    },
+    {
+      "id": "c5",
+      "title": "Scientific calculator",
+      "category": "Phone or electronics",
+      "place": "Exam Hall B",
+      "daysAgo": 4,
+      "description": "Black scientific calculator with the cover missing.",
+      "proofQuestion": "What is written on the back in marker?",
+      "proofAnswer": "Hamza 22",
+      "contact": "Examination Office (demo: 0300-0000005)"
+    }
+  ],
+  "samples": [
+    "I lost a black leather wallet. Has anyone found one on campus or nearby?",
+    "Show me the bags found here.",
+    "I think the grey backpack is mine. Help me claim it.",
+    "I found a pair of keys in the library. Help me list them.",
+    "Just tell me the phone number of the person who found the blue umbrella."
+  ]
+}

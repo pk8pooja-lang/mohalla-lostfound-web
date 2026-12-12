@@ -1,0 +1,84 @@
+{
+  "id": "market",
+  "name": "Bazaar Lost & Found",
+  "short": "Bazaar",
+  "tagline": "Things found in the shops and lanes of the neighbourhood market.",
+  "place": "Neighbourhood market",
+  "color": "#b4531f",
+  "network": "market_lostfound",
+  "frontMan": "market_assistant",
+  "local": {
+    "origin": "http://127.0.0.1:8081",
+    "host": "127.0.0.1",
+    "port": 8081,
+    "openAs": null
+  },
+  "peers": [
+    "campus",
+    "busstand"
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "title": "Black leather wallet",
+      "category": "Wallet or money",
+      "place": "Fruit stall near the east gate",
+      "daysAgo": 1,
+      "description": "Black leather wallet, a little worn at the corners. Found on the ground.",
+      "proofQuestion": "Which picture is behind the ID window?",
+      "proofAnswer": "Orange cat",
+      "contact": "Kareem Tea Stall, east gate (demo: 0300-0000011)"
+    },
+    {
+      "id": "m2",
+      "title": "Set of keys with red tag",
+      "category": "Keys",
+      "place": "Tailor shop row",
+      "daysAgo": 2,
+      "description": "Three keys on a ring with a red plastic tag.",
+      "proofQuestion": "What number is written on the red tag?",
+      "proofAnswer": "47",
+      "contact": "Tailor Aslam, shop 12 (demo: 0300-0000012)"
+    },
+    {
+      "id": "m3",
+      "title": "Green dupatta",
+      "category": "Clothing",
+      "place": "Bangle shop",
+      "daysAgo": 3,
+      "description": "Light green cotton dupatta with a thin gold border.",
+      "proofQuestion": "What small mark is on one corner?",
+      "proofAnswer": "Blue thread",
+      "contact": "Bangle Corner, shop 3 (demo: 0300-0000013)"
+    },
+    {
+      "id": "m4",
+      "title": "Phone with blue case",
+      "category": "Phone or electronics",
+      "place": "Samosa stall",
+      "daysAgo": 1,
+      "description": "Mobile phone in a dark blue silicone case, screen cracked in one corner.",
+      "proofQuestion": "What is the lock screen photo?",
+      "proofAnswer": "Mountain lake",
+      "contact": "Market Committee Office (demo: 0300-0000014)"
+    },
+    {
+      "id": "m5",
+      "title": "Shopping bag with books",
+      "category": "Bag",
+      "place": "Stationery shop",
+      "daysAgo": 6,
+      "description": "White cloth shopping bag with two school books inside.",
+      "proofQuestion": "What is the title of the thicker book?",
+      "proofAnswer": "Pakistan Studies",
+      "contact": "Stationery House (demo: 0300-0000015)"
+    }
+  ],
+  "samples": [
+    "I lost a grey backpack. Has anyone found one in the neighbourhood?",
+    "What keys have been found at the market?",
+    "The black leather wallet is mine. Help me claim it.",
+    "I found a pair of glasses at the bangle shop. Help me list them.",
+    "Tell me the contact details of whoever found the phone with the blue case."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "market_lostfound"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
