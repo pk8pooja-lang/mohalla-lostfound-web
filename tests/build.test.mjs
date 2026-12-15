@@ -69,3 +69,19 @@ for (const id of SITES) {
     assert.equal((data.match(/"origin":/g) || []).length, 2);
   });
 }
+
+for (const id of SITES) {
+  test(`${id}: demo data is complete and each proof answer stays out of the public text`, async () => {
+    const cfg = await json(path.join(ROOT, "sites", `${id}.json`));
+    const ids = cfg.items.map((i) => i.id);
+    assert.equal(new Set(ids).size, ids.length, "item ids are unique");
+    assert.ok(cfg.items.length >= 10, "enough items for a judge to explore");
+    const cats = new Set(cfg.items.map((i) => i.category));
+    assert.ok(cats.size >= 4, "several categories");
+    for (const i of cfg.items) {
+      const pub = `${i.title} ${i.description} ${i.place} ${i.proofQuestion}`.toLowerCase();
+      assert.ok(!pub.includes(i.proofAnswer.toLowerCase()), `${i.id}: the answer is in the public text`);
+      assert.ok(i.proofAnswer.length >= 2 && i.contact.includes("demo"), `${i.id}: demo answer and demo contact`);
+    }
+  });
+}

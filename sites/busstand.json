@@ -72,6 +72,83 @@
       "proofQuestion": "What is written on the cleaning cloth?",
       "proofAnswer": "Noor Optics",
       "contact": "Booking Counter 2 (demo: 0300-0000025)"
+    },
+    {
+      "id": "b6",
+      "title": "Black cabin trolley bag",
+      "category": "Bag",
+      "place": "Platform 2",
+      "daysAgo": 2,
+      "description": "Small black cabin trolley bag, one wheel is loose.",
+      "proofQuestion": "What colour ribbon is on the handle?",
+      "proofAnswer": "Pink ribbon",
+      "contact": "Station Master's Office (demo: 0300-0000031)"
+    },
+    {
+      "id": "b7",
+      "title": "Black power bank",
+      "category": "Phone or electronics",
+      "place": "Ticket counter",
+      "daysAgo": 1,
+      "description": "Black power bank with a cracked corner.",
+      "proofQuestion": "What name is written on the back?",
+      "proofAnswer": "Hina",
+      "contact": "Ticket Counter 1 (demo: 0300-0000032)"
+    },
+    {
+      "id": "b8",
+      "title": "Brown woollen shawl",
+      "category": "Clothing",
+      "place": "Waiting hall",
+      "daysAgo": 4,
+      "description": "Brown woollen shawl, folded neatly on a seat.",
+      "proofQuestion": "What is stitched in the corner?",
+      "proofAnswer": "Letter S",
+      "contact": "Waiting Hall Attendant (demo: 0300-0000033)"
+    },
+    {
+      "id": "b9",
+      "title": "Blue lunch box",
+      "category": "Other",
+      "place": "Tea stall",
+      "daysAgo": 3,
+      "description": "Blue plastic lunch box with two compartments.",
+      "proofQuestion": "What food was inside?",
+      "proofAnswer": "Aloo paratha",
+      "contact": "Tea Stall, platform 1 (demo: 0300-0000034)"
+    },
+    {
+      "id": "b10",
+      "title": "Silver wristwatch",
+      "category": "Other",
+      "place": "Bus bay 4",
+      "daysAgo": 6,
+      "description": "Silver wristwatch with a brown leather strap.",
+      "proofQuestion": "What is engraved on the back?",
+      "proofAnswer": "Abdullah 2019",
+      "contact": "Bus Bay Supervisor (demo: 0300-0000035)"
+    },
+    {
+      "id": "b11",
+      "title": "Black card holder",
+      "category": "Wallet or money",
+      "place": "Rickshaw stand",
+      "daysAgo": 2,
+      "description": "Small black zip card holder with several cards.",
+      "proofQuestion": "What colour is the first card?",
+      "proofAnswer": "Golden",
+      "contact": "Rickshaw Union Office (demo: 0300-0000036)"
+    },
+    {
+      "id": "b12",
+      "title": "Olive document holder",
+      "category": "Documents or ID",
+      "place": "Ladies waiting room",
+      "daysAgo": 1,
+      "description": "Olive zip document holder with a few papers.",
+      "proofQuestion": "What is tucked in the front slot?",
+      "proofAnswer": "Bus ticket Lahore",
+      "contact": "Ladies Waiting Room (demo: 0300-0000037)"
     }
   ],
   "samples": [

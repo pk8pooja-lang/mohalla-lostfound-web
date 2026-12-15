@@ -84,3 +84,15 @@ test("reporting validates, seals, stores and can then be claimed", async () => {
   assert.equal(claimed.contact, "Chai stall, 0300-3333333");
   assert.ok(CATEGORIES.includes("Clothing"));
 });
+
+test("search understands synonyms, Roman Urdu words, plurals and one-letter typos", async () => {
+  const board = new Board(await site(), memory(), fixed);
+  assert.equal(board.search({ text: "mera batua kho gaya" })[0].id, "t1");
+  assert.equal(board.search({ text: "chabi" })[0].id, "t2");
+  assert.equal(board.search({ text: "walet" })[0].id, "t1");
+  assert.equal(board.search({ text: "key" })[0].id, "t2");
+  assert.equal(board.search({ text: "kala wallet" })[0].id, "t1");
+  assert.equal(board.search({ text: "show me everything" }).length, 2);
+  assert.equal(board.search({ text: "id" }).length, 0, "a short word matches whole words only");
+  assert.equal(board.search({ text: "spaceship" }).length, 0);
+});

@@ -35,9 +35,9 @@ export const SITE = {
       "description": "Black leather wallet, a little worn at the corners. Found on the ground.",
       "proofQuestion": "Which picture is behind the ID window?",
       "vault": {
-        "salt": "dVK+lKlC+yNbxkcPUq5Emg==",
-        "iv": "x34IHAOSa5mRkxV1",
-        "ct": "dI6t5v1ffjBr30Bs+WZL1sqSIh3rwSMys1aucDmRAvfScm2ZTAD12v2GLG+zUkGk4fo9AkYgXGDc7XGikYl3nw=="
+        "salt": "QAdvITCwGoHsVWnmsgx3/w==",
+        "iv": "9LN+C6EE5oBrtAI+",
+        "ct": "YKYV07lAV16mfYc/ON4MNQwygxOKkdIhm7nuUFQXalQEnvxBex9CUT4Ec2BpjcqPsOLDtYSYS7smPGoWf+WQPQ=="
       }
     },
     {
@@ -49,9 +49,9 @@ export const SITE = {
       "description": "Three keys on a ring with a red plastic tag.",
       "proofQuestion": "What number is written on the red tag?",
       "vault": {
-        "salt": "YQZGZCtxPtcFdthSUZLqsA==",
-        "iv": "6vN8RjeIu6jsYuPl",
-        "ct": "oOcQJIyhVAXBsVOkfTFCpnxhTmV3N7OuccKQH1qpTEa3Nskyrv9M/H/clkfnz/KUkcgbT2Cb4FOQBg=="
+        "salt": "Fw4NgBbMY2rU78n/YNJEVw==",
+        "iv": "aC6anrPeGFoEyCmY",
+        "ct": "aqQl7BsuhvM9vf0otcWlHDrFVYnUjNW1M/kWSv8fiMOscdkUHyDOEvzpO/Q+XnjZJZnUZBpPymXcCg=="
       }
     },
     {
@@ -63,9 +63,9 @@ export const SITE = {
       "description": "Light green cotton dupatta with a thin gold border.",
       "proofQuestion": "What small mark is on one corner?",
       "vault": {
-        "salt": "w1X1NkCbkpa2mhfeWidlGA==",
-        "iv": "ZXVvZEMCZ0IDKFkI",
-        "ct": "YTGEk1Sh460RrEAoauyy8kQIWBXt8jmJb0pUdsM13p1Oeut/LQk3I79uYtD7QagY2D/y75gQE3VyOg=="
+        "salt": "4IbFL7OTdqZnfRkKRhb0wQ==",
+        "iv": "5H6dkDgVnIicaMER",
+        "ct": "zPt5Nyb+JAezYZ5RzGlP9tg+uNEHsUto/+eUkL02mfjBy42wTSSnX7EH5/SJzv/M6h2+jkI2ZKpGbQ=="
       }
     },
     {
@@ -77,9 +77,9 @@ export const SITE = {
       "description": "Mobile phone in a dark blue silicone case, screen cracked in one corner.",
       "proofQuestion": "What is the lock screen photo?",
       "vault": {
-        "salt": "EkJ9Fn1H9yrpaPPFKLSbpw==",
-        "iv": "kwT6a3piqrFv/PCN",
-        "ct": "meh3Qymu67DZx3rfjlTmZA0J+cYoz8P5PETsgxZ2qffU1y4GtS5bweIQwUs/cxfUujA7hfDTBxWoX27I"
+        "salt": "vsn4qphfCmLouEkcRnIOGA==",
+        "iv": "yExu98cJzvP/HkBQ",
+        "ct": "9OZu+HC+zGGbNFACuvKHH9HeBgU89hWid7v4UQ0OjMxlCAw+DAkdUJf4y8szlMao5eBP3tdzAnsCZru4"
       }
     },
     {
@@ -91,9 +91,107 @@ export const SITE = {
       "description": "White cloth shopping bag with two school books inside.",
       "proofQuestion": "What is the title of the thicker book?",
       "vault": {
-        "salt": "aO5vsEqftgKg2GTY72dcGw==",
-        "iv": "GzmwolOqDygyffLI",
-        "ct": "Psq2cWmiX/rFwWE101h4qjyWnHizgszYsdW/bohAbSYpS0vk3iHHtunSy4ZEAIancpeC8P0="
+        "salt": "NTzlx+NsweEm9MyPEPuXYw==",
+        "iv": "WCgWDgsbpaBGUijo",
+        "ct": "DWohxMs5Xk6dw3/W1Py9w52CCTOaPAZsHcyWyQnLEqeBTRkQF/6XUNdnPa0VkEOeXgL5ZpI="
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Red handbag",
+      "category": "Bag",
+      "place": "Cloth market, lane 2",
+      "daysAgo": 2,
+      "description": "Red plastic handbag with a gold buckle.",
+      "proofQuestion": "What is inside the zip pocket?",
+      "vault": {
+        "salt": "NiZ2EQb3nufdAVZd8EV9kg==",
+        "iv": "fQo8wegFDFMWdc8o",
+        "ct": "bqbhs34V8HGnj0rQGnYB3Ie7j78GPZA3psYVS6nhMBdShRhbPTJB5Bm1tTOVJwahLmGcM5tuJVi2BBmqCw=="
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Black cap",
+      "category": "Clothing",
+      "place": "Barber shop",
+      "daysAgo": 3,
+      "description": "Black baseball cap with a small white logo.",
+      "proofQuestion": "What word is written inside the band?",
+      "vault": {
+        "salt": "tKdvmhfFkl6UJjcDQv2iqQ==",
+        "iv": "+0JyuNPOiUxC3TwA",
+        "ct": "BBU27hJ9fQXPNvG4G8/U5z+6044725W1eRZD1xGAMnot57Kwe0BzMJs5tSS7U9xbSFC1NNTdHTC0GQ=="
+      }
+    },
+    {
+      "id": "m8",
+      "title": "Round metal glasses",
+      "category": "Other",
+      "place": "Spice shop",
+      "daysAgo": 4,
+      "description": "Round gold-colour metal glasses in a hard case.",
+      "proofQuestion": "Whose name is on the case?",
+      "vault": {
+        "salt": "H/ZanHKSxX5e2SZsiVotSw==",
+        "iv": "GC9k12F2KwntDOVk",
+        "ct": "5Rvq2jv/gNM6aGRUxPGd4pGxCsLrepWsuJDPKhJ4RXQ04Shq1f6L663sVeVydr6ltu7qh6d3PJ2+Ng=="
+      }
+    },
+    {
+      "id": "m9",
+      "title": "Silver bracelet",
+      "category": "Other",
+      "place": "Bangle shop",
+      "daysAgo": 2,
+      "description": "Silver bracelet with small blue beads.",
+      "proofQuestion": "How many beads are on it?",
+      "vault": {
+        "salt": "yhWA2L4WpK3iTfKsZzezSw==",
+        "iv": "qhlEW+mpm4qoz7qy",
+        "ct": "d6zqPl3cF0H0N3MMTq0SovIe5gNrlObtTeUSl8+HmaPHOfonpV6fUXdOEwVRl30m1C5sKMSg229Hog=="
+      }
+    },
+    {
+      "id": "m10",
+      "title": "National ID card",
+      "category": "Documents or ID",
+      "place": "Bus bay at the market gate",
+      "daysAgo": 1,
+      "description": "ID card in a brown paper envelope (demo data only).",
+      "proofQuestion": "In which city was it issued?",
+      "vault": {
+        "salt": "u5Fj5zPOWMfNbyiGsQ4SuQ==",
+        "iv": "ABYp/cIdi5MoqFoE",
+        "ct": "RrThxWtScFQCnwlzZOH+tvFAOXsaFxDBBEZ1vxw7/fdCtquFhqulmcMR8Oig+3inNTeo+wGxJAqzM8Bx"
+      }
+    },
+    {
+      "id": "m11",
+      "title": "Wired earphones",
+      "category": "Phone or electronics",
+      "place": "Mobile repair shop",
+      "daysAgo": 5,
+      "description": "Wired earphones tangled around a small blue pouch.",
+      "proofQuestion": "What colour is the tape on the right earbud?",
+      "vault": {
+        "salt": "SNs2u/46fMl25QzQfzmewQ==",
+        "iv": "DZje5Zvb1gHeRfyX",
+        "ct": "83BZ8RaqY8gNeVTn3VN8nCfrvvH44L+ymHLJgv8vEv5u4431OvQxrfiRlXFDskFVn+qTEvEiFnG3"
+      }
+    },
+    {
+      "id": "m12",
+      "title": "Purple coin purse",
+      "category": "Wallet or money",
+      "place": "Vegetable stall",
+      "daysAgo": 3,
+      "description": "Small purple coin purse with a metal clasp.",
+      "proofQuestion": "What old coin is stuck inside the zip?",
+      "vault": {
+        "salt": "s59KOj+UksuDdZOCfgynxA==",
+        "iv": "7to1F6tmRKwkLSii",
+        "ct": "4EouM327T6A3VD1wOHpEubQgcZer+z5PR4Y3VyGzR9A8kIyTnypwGbvnqGLQzvJK4BjweRz+EiEj"
       }
     }
   ]

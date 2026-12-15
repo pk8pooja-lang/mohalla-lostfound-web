@@ -10,6 +10,17 @@ export class App {
   static page = null;
 }
 
+const ICONS = {
+  "Wallet or money": "👛", "Phone or electronics": "📱", Bag: "🎒", Keys: "🔑",
+  "Documents or ID": "🪪", Clothing: "🧥", Other: "📦",
+};
+
+/** "today", "yesterday" or "3 days ago", from two YYYY-MM-DD dates. */
+function ago(date, today) {
+  const days = Math.round((Date.parse(`${today}T12:00:00Z`) - Date.parse(`${date}T12:00:00Z`)) / 86400000);
+  return days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`;
+}
+
 class LostFoundPage {
   /**
    * :param doc: The document to draw into.
@@ -36,6 +47,8 @@ class LostFoundPage {
     this.$("search-text").addEventListener("input", () => this.render());
     category.addEventListener("change", () => this.render());
     this.$("report-form").addEventListener("submit", (event) => this.submitReport(event));
+    this.$("empty-report").addEventListener("click", () => this.openReport({}));
+    this.$("stat-items").textContent = `${this.board.all().length} items on this board`;
     this.render();
   }
 
@@ -47,7 +60,11 @@ class LostFoundPage {
    */
   getState(query = {}) {
     const items = this.board.search(query);
+    const note = items.length
+      ? undefined
+      : "Nothing on this board matches. Say so plainly. Offer to ask the other sites, and if the visitor found something themselves, offer to open the report form.";
     return {
+      note,
       site: { name: SITE.name, place: SITE.place, url: SITE.url },
       today: this.board.clock(),
       categories: CATEGORIES,
@@ -109,8 +126,35 @@ class LostFoundPage {
     const found = this.board.search({ text: this.$("search-text").value, category: this.$("search-category").value });
     const list = this.$("items");
     list.replaceChildren(...found.map((item) => this.card(item)));
-    this.$("count").textContent = `${found.length} item${found.length === 1 ? "" : "s"} on this board`;
+    this.$("count").textContent = `${found.length} item${found.length === 1 ? "" : "s"} shown`;
     this.$("empty").hidden = found.length > 0;
+    this.drawChips();
+  }
+
+  /** Quick filters with counts. They set the same category box the assistant's search uses. */
+  drawChips() {
+    const select = this.$("search-category");
+    const text = this.$("search-text").value;
+    const all = this.board.search({ text });
+    const buttons = [["any", "All", all.length]];
+    for (const name of CATEGORIES) {
+      const n = all.filter((i) => i.category === name).length;
+      if (n > 0) {
+        buttons.push([name, name, n]);
+      }
+    }
+    this.$("chips").replaceChildren(
+      ...buttons.map(([value, label, n]) => {
+        const button = this.el("button", `${ICONS[value] ? ICONS[value] + " " : ""}${label} · ${n}`, "filter");
+        button.type = "button";
+        button.setAttribute("aria-pressed", String(select.value === value));
+        button.addEventListener("click", () => {
+          select.value = value;
+          this.render();
+        });
+        return button;
+      }),
+    );
   }
 
   el(tag, text = "", className = "") {
@@ -126,9 +170,12 @@ class LostFoundPage {
     const card = this.el("article", "", "item");
     card.dataset.id = item.id;
     const chips = this.el("div", "", "chips");
-    chips.append(this.el("span", item.category, "chip"), this.el("span", `Found ${item.foundOn}`, "chip plain"));
+    chips.append(this.el("span", item.category, "chip"), this.el("span", `Found ${ago(item.foundOn, this.board.clock())}`, "chip plain"));
+    const head = this.el("div", "", "item-head");
+    head.append(this.el("span", ICONS[item.category] || ICONS.Other, "icon"), this.el("h3", item.title));
+    head.firstChild.setAttribute("aria-hidden", "true");
     card.append(
-      this.el("h3", item.title),
+      head,
       chips,
       this.el("p", `${item.place}. ${item.description}`),
       this.el("span", `ID ${item.id} · ${item.listedBy}`, "id"),

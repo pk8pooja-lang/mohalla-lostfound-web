@@ -35,9 +35,9 @@ export const SITE = {
       "description": "Grey laptop backpack, zip on the front pocket is broken.",
       "proofQuestion": "Which book is inside the main compartment?",
       "vault": {
-        "salt": "Z9+NoWJPXcjCISMYHyx0OA==",
-        "iv": "5aEzpRsqegR9PKNh",
-        "ct": "n808v0GgRv+mnMI4umbp21iyYw7XXQGPyt+qgmnf0Kv+0N2C1vrylIOwE4JfxgD2e7EhZlOLMvMSCN+U2wWIw1c="
+        "salt": "VBbwuJ2oxn42/59gr6MDjA==",
+        "iv": "7QO24jqvMGqhJUso",
+        "ct": "MfIrm3acGX55bb+FQf65YYY8USF+8MWXWv6KLx9L3pNeJkE4xP7LKla2JOsnKgPa/RtURp8fmRIkI+CrfG/d3Qc="
       }
     },
     {
@@ -49,9 +49,9 @@ export const SITE = {
       "description": "Small silver wireless earbuds charging case with a scratched lid.",
       "proofQuestion": "What name is on the sticker under the case?",
       "vault": {
-        "salt": "xlfz0jq4q+Tya+StKeBjaw==",
-        "iv": "3tIRlV7mMZEONdpS",
-        "ct": "QvqioR/rNTReJCD0CeyWefGCqoDGD4Z5YGQ1w/0T2qO6G0EUy7UhtcZOw3bH2w6a+lHTYCANrlyxae+5fmSy0cDq67E="
+        "salt": "0b7KyTeOq8uYOdJQVRcLyw==",
+        "iv": "xboXWlo/0baIctAs",
+        "ct": "MDy/gHjw4SMZbWZjOCQKMmJC0VXhUEm9DbTbSiGFG1RwU33DVohO9CKmK4+o42wRc6C/1pUjIjJFIqroJj58hL50pUk="
       }
     },
     {
@@ -63,9 +63,9 @@ export const SITE = {
       "description": "University student ID card in a clear plastic holder.",
       "proofQuestion": "What is the last name on the card?",
       "vault": {
-        "salt": "fI84r+VC+jCacyTxrWFEXg==",
-        "iv": "P9qlwbRZSRL0ZahR",
-        "ct": "N4OhyDVNo5jmnqRuBpNF9KxDUMHn7+OADlGYrpcU6bqeBceBXkqNJ4py3vIrUck/WadjcZCkUBU="
+        "salt": "huhJeGzJ3WlRSz3L47T6IA==",
+        "iv": "NQ3w2g0WlUXC2NOY",
+        "ct": "TtN79v4m1auRGlC+k5T/E4QBIMGCy6f+y8TfX38pVMa0/+ZPjC0H5HnRpQo2sioZfIAKPr0yuQg="
       }
     },
     {
@@ -77,9 +77,9 @@ export const SITE = {
       "description": "Dark blue folding umbrella with a wooden handle.",
       "proofQuestion": "What colour is the strap?",
       "vault": {
-        "salt": "D3BPdcHH3Mozar5lP8gP0w==",
-        "iv": "Yq93nzDIIlsItR6h",
-        "ct": "PXnblPJZO4PzkLkM8zrgppuGlYWAAvRRFGcUQpulVR9jV7L68ehnKII8caUbK4JZxz0S+j18TdX3"
+        "salt": "OXDiVXzgPlqrC7jiyEBkHg==",
+        "iv": "SsWt00+gFCxGdUgQ",
+        "ct": "CEKJh9H7+kZ9Hpz7J68GLgBjhqq5P4k6FOXwum6puN8RgZNKqzprfvPUJkzthBfMapiIjKt2BmTB"
       }
     },
     {
@@ -91,9 +91,107 @@ export const SITE = {
       "description": "Black scientific calculator with the cover missing.",
       "proofQuestion": "What is written on the back in marker?",
       "vault": {
-        "salt": "my25S1b0YnIwaBzE7rg7ZQ==",
-        "iv": "yZL5lM/FaL+X9wLM",
-        "ct": "m2b3188gNBdkaDlJPAA3tswyTu+9LKMlBgiGfwmnOrfbQQPUoetr6tl5zfpEar5H8qKA52aRAA=="
+        "salt": "rMuMKoGqrhc3tfQVp2/90g==",
+        "iv": "i8yWQEb1FKfvbM0J",
+        "ct": "5ozTaJzqoZB1dzj2keDRRxnq6WkzQEvn0PGoLUayyNA11hYId0c6GB1fDtBzeMzEMusKuRMGow=="
+      }
+    },
+    {
+      "id": "c6",
+      "title": "Steel water bottle",
+      "category": "Other",
+      "place": "Sports ground, near the pavilion",
+      "daysAgo": 2,
+      "description": "Silver steel water bottle, dented near the base.",
+      "proofQuestion": "What sticker is on the lid?",
+      "vault": {
+        "salt": "3DWEM9IbinUuvmFCh1yTPA==",
+        "iv": "uNOqxwfHzTjnAvU5",
+        "ct": "0za9J01WVxr3ifNwh9vcxBky5k87CczSokG9jluRQilg3QPrtxCWk7V7ifTCnHkxkWM="
+      }
+    },
+    {
+      "id": "c7",
+      "title": "Reading glasses",
+      "category": "Other",
+      "place": "Library, ground floor desks",
+      "daysAgo": 4,
+      "description": "Black-framed reading glasses in a soft cloth pouch.",
+      "proofQuestion": "What colour is the zip of the pouch?",
+      "vault": {
+        "salt": "EX5xAKiY5YGtwdqpCf512A==",
+        "iv": "JHWgQFcd6UYgDeDC",
+        "ct": "YO3oa6wioORZaP2NmzSardWDqToa+LhWSN3Xv/M+dPJ9WB+Rhyt49Vn8Tkpcp/WnHE+RCwSq"
+      }
+    },
+    {
+      "id": "c8",
+      "title": "Laptop charger",
+      "category": "Phone or electronics",
+      "place": "Computer lab 3",
+      "daysAgo": 1,
+      "description": "Laptop charger with a long white cable, the label is peeling.",
+      "proofQuestion": "What is written on the cable tie?",
+      "vault": {
+        "salt": "fLB/SvF9x1Jxraytx5GbvA==",
+        "iv": "mu7gHjDC/yrvjKIu",
+        "ct": "5pGAB6zUBk3+ETn/KJUxV/mGEMx1uoKzzxuQ/oxbJxKjwVQPYSTt4TJOgmtGSZDbTlz/MODJ+I0="
+      }
+    },
+    {
+      "id": "c9",
+      "title": "Navy zip hoodie",
+      "category": "Clothing",
+      "place": "Bench outside the cafeteria",
+      "daysAgo": 3,
+      "description": "Navy zip-up hoodie, size medium, a little faded.",
+      "proofQuestion": "What is written in marker on the collar tag?",
+      "vault": {
+        "salt": "jKRnO8LK7hQHBhvL7PTQbw==",
+        "iv": "UV313Hw8Rxcya76M",
+        "ct": "a1/y5i0dTxjDEL0m3gA1V6UQkWcNxH+vKXhA98UsXg+ziFVg7Q4r60EuR7EWs81QqkXi4g+5EeimnhUIgZ1cFK+XQU4="
+      }
+    },
+    {
+      "id": "c10",
+      "title": "Red spiral notebook",
+      "category": "Other",
+      "place": "Lecture hall 4",
+      "daysAgo": 6,
+      "description": "Spiral notebook with a red cover and many pages of notes.",
+      "proofQuestion": "What is drawn on the last page?",
+      "vault": {
+        "salt": "A/H5rCXCa5aJd9aVJX2NNg==",
+        "iv": "nbyAzMNNiA4ZZIcZ",
+        "ct": "XZ37Al+Q8vyDXJsuaESMFb5ARoUz6NwVc7XaQmK/TlE3vFiN6a4wZj/sLiJsZ0dVNfqDpusEOnt4bdw="
+      }
+    },
+    {
+      "id": "c11",
+      "title": "White smartphone",
+      "category": "Phone or electronics",
+      "place": "Lecture hall 2, back row",
+      "daysAgo": 1,
+      "description": "White smartphone in a clear case, the battery is low.",
+      "proofQuestion": "What is the wallpaper picture?",
+      "vault": {
+        "salt": "6fSnMF1cYbV45s/wmFzK+Q==",
+        "iv": "utUy1+qm6tjPlW3H",
+        "ct": "Ns30rpg/VIDhECogXhTHJ0Vg+CdcGL103LwIQAmAtC+oi9VJxCn05vIutUv2Hx4d/0ImkQJfhLVm27PXCDKhwaE="
+      }
+    },
+    {
+      "id": "c12",
+      "title": "Brass locker key",
+      "category": "Keys",
+      "place": "Gym corridor",
+      "daysAgo": 5,
+      "description": "Small brass key on a blue ribbon, probably for a locker.",
+      "proofQuestion": "What is stamped on the key?",
+      "vault": {
+        "salt": "jSGVdhYFoNRhGJh2QJbqiA==",
+        "iv": "XI3DUDSaUOQIPlA6",
+        "ct": "mU7ofAoy3UKKJQYcut6qlZPzE6+lGFU5Mmn5neZipIjOvK7IE7v9caTIoEYznwX6edo="
       }
     }
   ]

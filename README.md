@@ -24,7 +24,7 @@ Open any one, expand **AI model settings**, and add your own key (or choose **Co
 OpenRouter**). Then try: *"I lost a black leather wallet. Has anyone found one on campus or
 nearby?"*, allow the two partner cards, and then: *"The black leather wallet is mine. Please
 start the claim for item m1."* A window opens on the Bazaar site. The demo proof answer is
-`orange cat`. Other demo answers are in `sites/*.json`.
+`orange cat`. Every demo item has its own answer: see [DEMO-ANSWERS.md](DEMO-ANSWERS.md) (12 fake items per site).
 
 **Tested with** an OpenRouter free model (NVIDIA Nemotron 3.5 Super VL), from Pakistan, on all
 three live sites: search across sites, partner consent cards, and the claim window all work.

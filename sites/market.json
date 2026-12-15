@@ -72,6 +72,83 @@
       "proofQuestion": "What is the title of the thicker book?",
       "proofAnswer": "Pakistan Studies",
       "contact": "Stationery House (demo: 0300-0000015)"
+    },
+    {
+      "id": "m6",
+      "title": "Red handbag",
+      "category": "Bag",
+      "place": "Cloth market, lane 2",
+      "daysAgo": 2,
+      "description": "Red plastic handbag with a gold buckle.",
+      "proofQuestion": "What is inside the zip pocket?",
+      "proofAnswer": "Hair clips",
+      "contact": "Cloth Market Association (demo: 0300-0000016)"
+    },
+    {
+      "id": "m7",
+      "title": "Black cap",
+      "category": "Clothing",
+      "place": "Barber shop",
+      "daysAgo": 3,
+      "description": "Black baseball cap with a small white logo.",
+      "proofQuestion": "What word is written inside the band?",
+      "proofAnswer": "Sultan",
+      "contact": "Barber Zubair, shop 7 (demo: 0300-0000017)"
+    },
+    {
+      "id": "m8",
+      "title": "Round metal glasses",
+      "category": "Other",
+      "place": "Spice shop",
+      "daysAgo": 4,
+      "description": "Round gold-colour metal glasses in a hard case.",
+      "proofQuestion": "Whose name is on the case?",
+      "proofAnswer": "Farah",
+      "contact": "Spice Corner, shop 21 (demo: 0300-0000018)"
+    },
+    {
+      "id": "m9",
+      "title": "Silver bracelet",
+      "category": "Other",
+      "place": "Bangle shop",
+      "daysAgo": 2,
+      "description": "Silver bracelet with small blue beads.",
+      "proofQuestion": "How many beads are on it?",
+      "proofAnswer": "Eleven",
+      "contact": "Bangle Corner, shop 3 (demo: 0300-0000019)"
+    },
+    {
+      "id": "m10",
+      "title": "National ID card",
+      "category": "Documents or ID",
+      "place": "Bus bay at the market gate",
+      "daysAgo": 1,
+      "description": "ID card in a brown paper envelope (demo data only).",
+      "proofQuestion": "In which city was it issued?",
+      "proofAnswer": "Multan",
+      "contact": "Market Committee Office (demo: 0300-0000020)"
+    },
+    {
+      "id": "m11",
+      "title": "Wired earphones",
+      "category": "Phone or electronics",
+      "place": "Mobile repair shop",
+      "daysAgo": 5,
+      "description": "Wired earphones tangled around a small blue pouch.",
+      "proofQuestion": "What colour is the tape on the right earbud?",
+      "proofAnswer": "Yellow tape",
+      "contact": "Mobile Mart, shop 15 (demo: 0300-0000021)"
+    },
+    {
+      "id": "m12",
+      "title": "Purple coin purse",
+      "category": "Wallet or money",
+      "place": "Vegetable stall",
+      "daysAgo": 3,
+      "description": "Small purple coin purse with a metal clasp.",
+      "proofQuestion": "What old coin is stuck inside the zip?",
+      "proofAnswer": "Old rupee",
+      "contact": "Vegetable Row Office (demo: 0300-0000022)"
     }
   ],
   "samples": [

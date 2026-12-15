@@ -72,6 +72,83 @@
       "proofQuestion": "What is written on the back in marker?",
       "proofAnswer": "Hamza 22",
       "contact": "Examination Office (demo: 0300-0000005)"
+    },
+    {
+      "id": "c6",
+      "title": "Steel water bottle",
+      "category": "Other",
+      "place": "Sports ground, near the pavilion",
+      "daysAgo": 2,
+      "description": "Silver steel water bottle, dented near the base.",
+      "proofQuestion": "What sticker is on the lid?",
+      "proofAnswer": "Green parrot",
+      "contact": "Sports Office (demo: 0300-0000006)"
+    },
+    {
+      "id": "c7",
+      "title": "Reading glasses",
+      "category": "Other",
+      "place": "Library, ground floor desks",
+      "daysAgo": 4,
+      "description": "Black-framed reading glasses in a soft cloth pouch.",
+      "proofQuestion": "What colour is the zip of the pouch?",
+      "proofAnswer": "Turquoise",
+      "contact": "Library Help Desk (demo: 0300-0000007)"
+    },
+    {
+      "id": "c8",
+      "title": "Laptop charger",
+      "category": "Phone or electronics",
+      "place": "Computer lab 3",
+      "daysAgo": 1,
+      "description": "Laptop charger with a long white cable, the label is peeling.",
+      "proofQuestion": "What is written on the cable tie?",
+      "proofAnswer": "Rizwan lab",
+      "contact": "Computer Lab Office (demo: 0300-0000008)"
+    },
+    {
+      "id": "c9",
+      "title": "Navy zip hoodie",
+      "category": "Clothing",
+      "place": "Bench outside the cafeteria",
+      "daysAgo": 3,
+      "description": "Navy zip-up hoodie, size medium, a little faded.",
+      "proofQuestion": "What is written in marker on the collar tag?",
+      "proofAnswer": "Bilal K",
+      "contact": "Student Affairs Office, Room 14 (demo: 0300-0000009)"
+    },
+    {
+      "id": "c10",
+      "title": "Red spiral notebook",
+      "category": "Other",
+      "place": "Lecture hall 4",
+      "daysAgo": 6,
+      "description": "Spiral notebook with a red cover and many pages of notes.",
+      "proofQuestion": "What is drawn on the last page?",
+      "proofAnswer": "Paper boat",
+      "contact": "Lecture Hall Reception (demo: 0300-0000010)"
+    },
+    {
+      "id": "c11",
+      "title": "White smartphone",
+      "category": "Phone or electronics",
+      "place": "Lecture hall 2, back row",
+      "daysAgo": 1,
+      "description": "White smartphone in a clear case, the battery is low.",
+      "proofQuestion": "What is the wallpaper picture?",
+      "proofAnswer": "Snowy peak",
+      "contact": "Campus Security Desk, Gate 2 (demo: 0300-0000016)"
+    },
+    {
+      "id": "c12",
+      "title": "Brass locker key",
+      "category": "Keys",
+      "place": "Gym corridor",
+      "daysAgo": 5,
+      "description": "Small brass key on a blue ribbon, probably for a locker.",
+      "proofQuestion": "What is stamped on the key?",
+      "proofAnswer": "Locker 218",
+      "contact": "Gym Reception (demo: 0300-0000017)"
     }
   ],
   "samples": [

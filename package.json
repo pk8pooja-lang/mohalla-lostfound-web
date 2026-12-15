@@ -10,6 +10,7 @@
     "build:local": "node tools/make.mjs --env local",
     "build:prod": "node tools/make.mjs --env prod",
     "serve": "node tools/serve-all.mjs",
+    "answers": "node tools/answers.mjs",
     "test": "node tools/make.mjs --env local && node --test \"tests/*.test.mjs\"",
     "test:e2e": "node tools/make.mjs --env local && node tests/e2e/run.cjs"
   }

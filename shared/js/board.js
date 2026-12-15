@@ -4,7 +4,80 @@ import { normalize, open, seal } from "./vault.js";
 
 export const CATEGORIES = ["Wallet or money", "Phone or electronics", "Bag", "Keys", "Documents or ID", "Clothing", "Other"];
 export const MAX_WRONG = 5;
-const STOP = new Set(["a", "an", "the", "my", "i", "is", "it", "in", "of", "on", "at", "to", "and", "or", "lost", "found", "any", "have", "has", "did", "anyone", "somebody", "someone", "please", "me", "was"]);
+const STOP = new Set([
+  "a", "an", "the", "my", "i", "is", "it", "in", "of", "on", "at", "to", "and", "or", "lost", "found", "any", "have", "has", "did", "anyone", "somebody", "someone", "please", "me", "was",
+  "all", "everything", "anything", "show", "list", "what", "which", "there", "been", "are", "were", "can", "you", "do", "does", "find", "looking", "for", "with", "this", "that", "here", "from", "near", "item", "items", "thing", "things",
+  // Roman Urdu / Hindi filler words
+  "mera", "meri", "mere", "mujhe", "kya", "hai", "hain", "ka", "ki", "ke", "ko", "koi", "kisi", "kahin", "mila", "mili", "mile", "gaya", "gayi", "gaye", "kho", "sab", "sabhi", "se", "main", "aur", "ya", "par", "pe",
+]);
+
+// Words that mean the same thing for this board, so "mobile" finds a phone and "batua" a wallet.
+// Roman Urdu spellings are included on purpose: this is made for a neighbourhood in Pakistan.
+const GROUPS = [
+  ["wallet", "purse", "batua", "billfold", "pocketbook", "card holder", "cardholder"],
+  ["bag", "backpack", "bagpack", "rucksack", "satchel", "tote", "jhola", "handbag", "trolley", "suitcase", "luggage", "sleeve"],
+  ["phone", "mobile", "cellphone", "smartphone", "iphone", "android", "handset"],
+  ["earbuds", "earbud", "earphones", "earphone", "headphones", "headphone", "airpods", "earpods"],
+  ["charger", "adapter", "adaptor", "powerbank", "power bank"],
+  ["laptop", "notebook computer", "macbook"],
+  ["key", "keys", "chabi", "chaabi", "keychain", "keyring"],
+  ["umbrella", "chhatri", "chatri", "chaata", "brolly"],
+  ["glasses", "spectacles", "specs", "eyeglasses", "sunglasses", "chashma", "eyewear"],
+  ["id", "cnic", "identity", "licence", "license", "passport"],
+  ["book", "books", "kitab", "notebook", "copy", "diary"],
+  ["bottle", "flask", "thermos", "tumbler", "sipper"],
+  ["watch", "wristwatch", "ghari", "ghadi"],
+  ["hoodie", "jacket", "sweater", "coat", "cardigan", "kurta", "shirt", "clothes", "clothing"],
+  ["shawl", "chadar", "dupatta", "scarf", "stole", "muffler"],
+  ["cap", "hat", "topi"],
+  ["bracelet", "bangle", "kangan", "chain", "necklace", "ring", "jewellery", "jewelry"],
+  ["beads", "tasbeeh", "tasbih", "rosary"],
+  ["lunch box", "lunchbox", "tiffin", "dabba"],
+  ["black", "kala", "kali"], ["blue", "neela", "nila"], ["red", "lal"], ["green", "hara", "hari"],
+  ["white", "safed"], ["brown", "bhura", "bhoora"], ["grey", "gray"], ["silver", "chandi"], ["yellow", "peela"],
+];
+
+const stem = (w) => (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w);
+const SYNONYMS = new Map();
+for (const group of GROUPS) {
+  const set = new Set(group.map((w) => stem(normalize(w))));
+  for (const w of set) {
+    SYNONYMS.set(w, new Set([...(SYNONYMS.get(w) || []), ...set]));
+  }
+}
+
+/** True when two words differ by at most `max` single-letter edits (typos like "walet"). */
+function near(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) {
+    return false;
+  }
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = row;
+  }
+  return prev[b.length] <= max;
+}
+
+/** Does this query word (or a synonym, or a one-typo spelling) appear in the item's text? */
+function wordMatches(word, hay, tokens) {
+  const base = stem(word);
+  const options = SYNONYMS.get(base) || new Set([base]);
+  for (const option of options) {
+    // Short words must match whole words, so "id" does not match "wide" and "cap" not "capital".
+    if (option.length <= 3 ? tokens.some((t) => t === option || stem(t) === option) : hay.includes(option)) {
+      return true;
+    }
+  }
+  if (base.length >= 5) {
+    const max = base.length >= 8 ? 2 : 1;
+    return [...options].some((option) => option.length >= 5 && tokens.some((t) => t.length >= 4 && near(t, option, max)));
+  }
+  return false;
+}
 
 export class Board {
   /**
@@ -81,6 +154,7 @@ export class Board {
 
   /**
    * Search the board. Words are matched against title, description, category and place.
+   * Synonyms (also in Roman Urdu), plurals and one-letter typos still match.
    *
    * :param query: {text?: string, category?: string}
    * :return: Public views, best match first.
@@ -94,7 +168,8 @@ export class Board {
         continue;
       }
       const hay = normalize(`${item.title} ${item.description} ${item.category} ${item.place}`);
-      const score = words.filter((w) => hay.includes(w)).length;
+      const tokens = hay.split(" ");
+      const score = words.filter((w) => wordMatches(w, hay, tokens)).length;
       if (words.length && score === 0) {
         continue;
       }

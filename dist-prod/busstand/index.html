@@ -32,6 +32,11 @@
         <h1>Lost something? <span>Ask once, and every site in the neighbourhood checks.</span></h1>
         <p class="lead">Things left on buses, rickshaws and the waiting hall. Each site keeps its own list and has its own AI agent. Your assistant asks the other sites for you, and the finder's contact is revealed only when you prove the thing is yours.</p>
         <p class="hero-actions"><a class="btn" href="#assistant">Ask the assistant</a> <a class="btn ghost" href="#board">Browse what was found</a></p>
+        <ul class="stats" aria-label="At a glance">
+          <li id="stat-items">items on this board</li>
+          <li>3 linked sites, 3 agents</li>
+          <li>Contacts sealed in your browser</li>
+        </ul>
       </div>
       <ol class="how" aria-label="How it works">
         <li><strong>Describe it.</strong> Your assistant searches this site and asks the others, after you say yes.</li>
@@ -68,8 +73,12 @@
         <label class="sr" for="search-category">Category</label>
         <select id="search-category"><option value="any">All categories</option></select>
       </form>
+      <div id="chips" class="filters" role="group" aria-label="Filter by category"></div>
       <div id="items" class="items"></div>
-      <p id="empty" class="empty" hidden>Nothing here matches. The assistant can ask the other sites for you.</p>
+      <div id="empty" class="empty" hidden>
+        <p><strong>Nothing here matches.</strong> Try another word (for example <em>mobile</em>, <em>keys</em> or <em>batua</em>), ask the assistant to check the other sites, or list it yourself if you found it.</p>
+        <button id="empty-report" class="btn ghost" type="button">I found something</button>
+      </div>
     </section>
 
     <section class="report" aria-labelledby="report-heading">
